@@ -1,0 +1,12 @@
+[submodule "vggt"]
+	path = vggt
+	url = https://github.com/facebookresearch/vggt.git
+[submodule "VGGT4D"]
+	path = VGGT4D
+	url = https://github.com/3DAgentWorld/VGGT4D.git
+[submodule "Wan2.1"]
+	path = Wan2.1
+	url = https://github.com/Wan-Video/Wan2.1.git
+[submodule "StereoCrafter"]
+	path = StereoCrafter
+	url = https://github.com/TencentARC/StereoCrafter.git
