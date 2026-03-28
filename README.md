@@ -33,7 +33,7 @@ We run our code on Python 3.12 and Cuda 12.4. You can use Anaconda or Docker to 
 #### 2. Clone the repo
 ```bash
 # use --recursive to clone the dependent submodules
-git clone --recursive https://github.com/jiangyuabc/GeoBVS.git
+git clone --recursive https://github.com/MindVision-AI/GeoBVS.git
 cd GeoBVS
 ```
 
