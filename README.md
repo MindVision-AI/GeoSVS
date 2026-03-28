@@ -144,15 +144,14 @@ Arguments:
 (e.g., ./weights/Wan2.1-I2V-14B-720P).
 - `--image`: Path to the reference left-view first frame.This frame serves as the initialization image for the image-to-video generation process and will be automatically generated in Step 3 from the input video frames (e.g., frames_left_0.png).
 - `--src_video`: Path to the video generated from Step 1
-(e.g., root/GeoBVS-main/camel_splatting_results.mp4).
+(e.g., root/GeoBVS-main/skiing_splatting_results.mp4).
 - `--size`: Output video resolution in WIDTH,HEIGHT format
 (e.g., 832*480).
-- `--offload_model`: Enables CPU offloading to reduce GPU memory usage during inference
-(default: True).
+- `--offload_model`: Enables CPU offloading to reduce GPU memory usage during inference(e.g., True).
 - `--frame_num`: Number of frames to generate in the refined stereo video sequence
 (e.g., 37).
 - `--prompt`: Text prompt used to guide visual refinement and motion generation.
-- `--rho`: A scaling hyperparameter that empirically dictates the overall intensity of the geometric constraints(default: 2).
+- `--rho`: A scaling hyperparameter that empirically dictates the overall intensity of the geometric constraints(e.g., 2).
 
 The third step performs intra-step latent refinement using the Wan2.1 I2V model to enhance stereo consistency, improve visual quality, and generate the final refined right-view video sequence.
 
