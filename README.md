@@ -33,8 +33,8 @@ We run our code on Python 3.12 and Cuda 12.4. You can use Anaconda or Docker to 
 #### 2. Clone the repo
 ```bash
 # use --recursive to clone the dependent submodules
-git clone --recursive https://github.com/jiangyuabc/GeoBVS-main.git
-cd GeoBVS-main
+git clone --recursive https://github.com/jiangyuabc/GeoBVS.git
+cd GeoBVS
 ```
 
 #### 3. Install the requirements
@@ -78,12 +78,12 @@ wget -c "https://huggingface.co/facebook/VGGT_tracker_fixed/resolve/main/model_t
 ```
 #### 4.  Download the [vggt model](https://huggingface.co/facebook/VGGT-1B/resolve/main/model.pt) for the Cross-Frame Geometry-Aided Sampling.
 ```bash
-cd GeoBVS-main/weights
+cd GeoBVS/weights
 git clone “https://huggingface.co/facebook/VGGT-1B/resolve/main/model.pt”
 ```
 #### 5.   Download the [Wan2.1-I2V](https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-720P) model for the Intra-Step Latent Refinement.
 ```bash
-cd GeoBVS-main/weights
+cd GeoBVS/weights
 git clone “https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-720P”
 ```
 
@@ -114,7 +114,7 @@ The first step generates a video grid with input video, visualized depth map, oc
 #### 2. .Cross-Frame Geometry-Aided Sampling
 Execute the following command:
 ```bash
-cd GeoBVS-main
+cd GeoBVS
 python cross_frame_geometry_aided_sampling.py --video_path [PATH] --num_frames [NUMBER]
 ```
 Arguments:
@@ -134,7 +134,7 @@ The second step performs cross-frame geometry-aware sampling to improve spatial 
 #### 3. Intra-Step Latent Refinement
 Execute the following command:
 ```bash
-cd GeoBVS-main
+cd GeoBVS
 python intra_step_latent_refinement.py --task i2v-14B --ckpt_dir [PATH] --image [PATH] --src_video [PATH] --size [WIDTH]*[HEIGHT] --offload_model True --frame_num [NUMBER] --prompt [TEXT PROMPT] --rho [NUMBER]
 ```
 Arguments:
@@ -144,7 +144,7 @@ Arguments:
 (e.g., ./weights/Wan2.1-I2V-14B-720P).
 - `--image`: Path to the reference left-view first frame.This frame serves as the initialization image for the image-to-video generation process and will be automatically generated in Step 3 from the input video frames (e.g., frames_left_0.png).
 - `--src_video`: Path to the video generated from Step 1
-(e.g., root/GeoBVS-main/skiing_splatting_results.mp4).
+(e.g., root/GeoBVS/StereoCrafter/outputs/skiing_splatting_results.mp4).
 - `--size`: Output video resolution in WIDTH,HEIGHT format
 (e.g., 832*480).
 - `--offload_model`: Enables CPU offloading to reduce GPU memory usage during inference(e.g., True).
