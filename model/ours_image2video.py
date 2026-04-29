@@ -1007,7 +1007,7 @@ class WanI2V:
 
                     sigma_max = sample_scheduler.sigmas[0]
 
-                    # IRR 权重
+                    
                     w = (sigma_t / sigma_max).clamp(0, 1) .to(self.device) 
 
 
@@ -1030,7 +1030,8 @@ class WanI2V:
 
                     x0_fused = self.vae.encode([x0_fused])
 
-                    
+                    x0_new[:,1:,:,:] = x0_fused[0][:,:,:,:]
+
                     x0_new = x0_new.to(
                         torch.device('cpu') if offload_model else self.device)
 
