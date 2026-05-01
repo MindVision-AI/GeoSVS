@@ -5,7 +5,7 @@ Geometry-Guided Latent Alignment</h2>
 
 
 <a href=''><img src='https://img.shields.io/badge/arXiv-PDF-a92225'></a> &emsp;
-<a href=''><img src='https://mindvision-ai.github.io/GeoBVS_project_page' alt='Project Page'></a> &emsp;
+<a href='https://mindvision-ai.github.io/GeoBVS_project_page'><img src='https://img.shields.io/badge/Project_Page-Page-64fefe' alt='Project Page'></a> &emsp;
 <a href='https://huggingface.co/datasets/jiangyu123/GeoBVS_Dataset'><img src='https://img.shields.io/badge/Dataset-HuggingFace-yellow' alt='Dataset'></a> &emsp;</div>
 
 ## 💡 Abstract
