@@ -1,16 +1,17 @@
 
 <div align="center">
-<h2>Training-Free Binocular Video Synthesis via 
+<h2>Training-Free Stereo Video Synthesis via 
 Geometry-Guided Latent Alignment</h2>
 
 
 <a href=''><img src='https://img.shields.io/badge/arXiv-PDF-a92225'></a> &emsp;
 <a href='https://mindvision-ai.github.io/GeoBVS_project_page'><img src='https://img.shields.io/badge/Project_Page-Page-64fefe' alt='Project Page'></a> &emsp;
-<a href='https://huggingface.co/datasets/jiangyu123/GeoBVS_Dataset'><img src='https://img.shields.io/badge/Dataset-HuggingFace-yellow' alt='Dataset'></a> &emsp;</div>
+<a href='https://huggingface.co/datasets/jiangyu123/GeoSVS'><img src='https://img.shields.io/badge/Dataset-HuggingFace-yellow' alt='Dataset'></a> &emsp;</div>
 
 ## 💡 Abstract
 
-Despite the remarkable success of video diffusion models in high-fidelity generation, synthesizing binocular video remains challenging due to the strict demands of cross-view consistency and epipolar accuracy. Existing methods struggle with structural distortions from naive warping or require computationally prohibitive multi-view fine-tuning that degrades generative priors. In this paper, we present Geometry-guided Binocular Video Synthesis (GeoBVS), a novel, training-free framework that elegantly synergizes explicit geometric constraints with the powerful implicit priors of pre-trained video diffusion models. To overcome the limitations of standard 3D warping, our framework introduces two core innovations. First, Cross-Frame Geometry-Guided Sampling (CFGS) accurately reconstructs disoccluded areas by aggregating reliable pixels across frames, providing a physically grounded geometric reference. Second, an Intra-Step Latent Refinement stage employs Dual-Path Latent Alignment (DLA) to seamlessly harmonize these structural anchors with the diffusion model's generative latent space (e.g., Wan2.1). By intelligently integrating precise geometric guidance without the heavy cost of retraining, GeoBVS produces stereoscopically accurate videos with highly stable, temporally coherent textures. Extensive experiments demonstrate that our approach significantly surpasses existing generative baselines in perceptual quality and exact cross-view consistency.
+Despite the remarkable success of video diffusion models in high-fidelity generation, synthesizing stereo video remains challenging due to the demand of cross-view consistency and epipolar accuracy. Existing methods struggle with structural distortions from naive warping or require computationally prohibitive fine-tuning of video foundation models. In this paper, we present Geometry-guided Stereo Video Synthesis (GeoSVS), a novel, training-free framework that elegantly synergizes explicit geometric constraints with the robust implicit priors of pre-trained video diffusion models. To overcome the limitations of standard 3D warping, our framework introduces two core innovations. First, Cross-Frame Geometry-Guided Sampling (CFGS) accurately reconstructs disoccluded areas by aggregating reliable pixels across frames, providing a physically grounded geometric reference. Second, an Intra-Step Latent Refinement stage employs Dual-Path Latent Alignment (DLA) to seamlessly harmonize these structural anchors with the diffusion model's latent space (e.g., Wan2.1).   By integrating precise geometric guidance, GeoSVS produces stereoscopically accurate videos with highly stable, temporally coherent textures. In addition, we present a new benchmark dataset that supports more reliable full-reference evaluation than existing no-reference benchmarks with diverse domains and controllable disparity settings. Extensive experiments on this benchmark demonstrate that our approach consistently outperforms existing baselines in both perceptual quality and cross-view consistency.
+
 
 ![figure1](assets/figure1.jpg)
 
