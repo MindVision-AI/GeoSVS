@@ -136,7 +136,7 @@ Arguments:
 The second step performs cross-frame geometry-aware sampling to improve spatial consistency across frames before latent refinement. It prepares aligned frame data for the next stage, as shown below:
 
 <div style="display: flex; justify-content: center; gap: 10px;">
-    <img src="assets/mask.png alt="mask" width="400"/>
+    <img src="assets/mask.png" alt="mask" width="400"/>
     <img src="assets/left.png" alt="left" width="400"/>
 </div>
 
