@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- Primary Meta Tags -->
+  <!-- TODO: Replace with your paper title and author names -->
+  <meta name="title" content="PAPER_TITLE - AUTHOR_NAMES">
+  <!-- TODO: Write a compelling 150-160 character description of your research -->
+  <meta name="description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <!-- TODO: Add 5-10 relevant keywords for your research area -->
+  <meta name="keywords" content="KEYWORD1, KEYWORD2, KEYWORD3, machine learning, computer vision, AI">
+  <!-- TODO: List all authors -->
+  <meta name="author" content="FIRST_AUTHOR_NAME, SECOND_AUTHOR_NAME">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="article">
+  <!-- TODO: Replace with your institution or lab name -->
+  <meta property="og:site_name" content="INSTITUTION_OR_LAB_NAME">
+  <!-- TODO: Same as paper title above -->
+  <meta property="og:title" content="PAPER_TITLE">
+  <!-- TODO: Same as description above -->
+  <meta property="og:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <!-- TODO: Replace with your actual website URL -->
+  <meta property="og:url" content="https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE">
+  <!-- TODO: Create a 1200x630px preview image and update path -->
+  <meta property="og:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PAPER_TITLE - Research Preview">
+  <meta property="article:published_time" content="2024-01-01T00:00:00.000Z">
+  <meta property="article:author" content="FIRST_AUTHOR_NAME">
+  <meta property="article:section" content="Research">
+  <meta property="article:tag" content="KEYWORD1">
+  <meta property="article:tag" content="KEYWORD2">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- TODO: Replace with your lab/institution Twitter handle -->
+  <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE">
+  <!-- TODO: Replace with first author's Twitter handle -->
+  <meta name="twitter:creator" content="@AUTHOR_TWITTER_HANDLE">
+  <!-- TODO: Same as paper title above -->
+  <meta name="twitter:title" content="PAPER_TITLE">
+  <!-- TODO: Same as description above -->
+  <meta name="twitter:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <!-- TODO: Same as social preview image above -->
+  <meta name="twitter:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
+  <meta name="twitter:image:alt" content="PAPER_TITLE - Research Preview">
+
+  <!-- Academic/Research Specific -->
+  <meta name="citation_title" content="PAPER_TITLE">
+  <meta name="citation_author" content="FIRST_AUTHOR_LAST, FIRST_AUTHOR_FIRST">
+  <meta name="citation_author" content="SECOND_AUTHOR_LAST, SECOND_AUTHOR_FIRST">
+  <meta name="citation_publication_date" content="2024">
+  <meta name="citation_conference_title" content="CONFERENCE_NAME">
+  <meta name="citation_pdf_url" content="https://YOUR_DOMAIN.com/static/pdfs/paper.pdf">
+  
+  <!-- Additional SEO -->
+  <meta name="theme-color" content="#2563eb">
+  <meta name="msapplication-TileColor" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://ajax.googleapis.com">
+  <link rel="preconnect" href="https://documentcloud.adobe.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+
+  <!-- TODO: Replace with your paper title and authors -->
+  <title>GeoSVS</title>
+  
+  <!-- Favicon and App Icons -->
+  <link rel="icon" type="image/x-icon" href="static/images/image.ico">
+  <link rel="apple-touch-icon" href="static/images/image.ico">
+  
+  <!-- Critical CSS - Load synchronously -->
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+  
+  <!-- Non-critical CSS - Load asynchronously -->
+  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  
+  <!-- Fallback for browsers that don't support preload -->
+  <noscript>
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </noscript>
+  
+  <!-- Fonts - Optimized loading -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Defer non-critical JavaScript -->
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/bulma-slider.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+  
+  <!-- Structured Data for Academic Papers -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "PAPER_TITLE",
+    "description": "BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "FIRST_AUTHOR_NAME",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "INSTITUTION_NAME"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "SECOND_AUTHOR_NAME",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "INSTITUTION_NAME"
+        }
+      }
+    ],
+    "datePublished": "2024-01-01",
+    "publisher": {
+      "@type": "Organization",
+      "name": "CONFERENCE_OR_JOURNAL_NAME"
+    },
+    "url": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE",
+    "image": "https://YOUR_DOMAIN.com/static/images/social_preview.png",
+    "keywords": ["KEYWORD1", "KEYWORD2", "KEYWORD3", "machine learning", "computer vision"],
+    "abstract": "FULL_ABSTRACT_TEXT_HERE",
+    "citation": "BIBTEX_CITATION_HERE",
+    "isAccessibleForFree": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "mainEntity": {
+      "@type": "WebPage",
+      "@id": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE"
+    },
+    "about": [
+      {
+        "@type": "Thing",
+        "name": "RESEARCH_AREA_1"
+      },
+      {
+        "@type": "Thing", 
+        "name": "RESEARCH_AREA_2"
+      }
+    ]
+  }
+  </script>
+  
+  <!-- Website/Organization Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "INSTITUTION_OR_LAB_NAME",
+    "url": "https://YOUR_INSTITUTION_WEBSITE.com",
+    "logo": "https://YOUR_DOMAIN.com/static/images/favicon.ico",
+    "sameAs": [
+      "https://twitter.com/YOUR_TWITTER_HANDLE",
+      "https://github.com/YOUR_GITHUB_USERNAME"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+
+  <main id="main-content">
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <!-- TODO: Replace with your paper title -->
+            <h1 class="title is-1 publication-title">Seeing Around Occlusions: Steering Video Diffusion with Geometric Anchors for Training-Free Stereo Video Synthesis</h1>
+            <div class="is-size-5 publication-authors">
+              <!-- TODO: Replace with your paper authors and their personal links -->
+              <span class="author-block">
+                <a href="FIRST AUTHOR PERSONAL LINK" target="_blank">Yu Jiang</a><sup>1,2</sup>,</span>
+              <span class="author-block">
+                <a href="SECOND AUTHOR PERSONAL LINK" target="_blank">Xiaoyan Li</a><sup>2</sup>,</span>
+                <span class="author-block">
+                  <a href="Third AUTHOR PERSONAL LINK" target="_blank">Chaofeng Chen</a><sup>1,*</sup>
+
+                  </span>
+                  </div>
+
+                  <div class="is-size-5 publication-authors">
+                    <!-- TODO: Replace with your institution and conference/journal info -->
+                    <span class="author-block"><sup>1</sup>Wuhan University<br></span>
+                    <!-- TODO: Remove this line if no equal contribution -->
+                    &nbsp;&nbsp;
+                    <span class="author-block">
+                      <sup>2</sup>Beijing University of Technology
+                    </span>
+                  </div>
+
+                  <div class="column has-text-centered">
+                    <div class="publication-links">
+                         <!-- TODO: Update with your arXiv paper ID -->
+                      <span class="link-block">
+                        <a href="https://arxiv.org/pdf/<ARXIV PAPER ID>.pdf" target="_blank"
+                        class="external-link button is-normal is-rounded is-dark">
+                        <span class="icon">
+                          <i class="fas fa-file-pdf"></i>
+                        </span>
+                        <span>Example Videos</span>
+                      </a>
+                    </span>
+
+                    <!-- TODO: Add your supplementary material PDF or remove this section -->
+                    <span class="link-block">
+                      <a href="https://huggingface.co/datasets/jiangyu123/GeoSVS_Dataset" target="_blank"
+                      class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fas fa-file-pdf"></i>
+                      </span>
+                      <span>Dataset</span>
+                    </a>
+                  </span>
+
+                  <!-- TODO: Replace with your GitHub repository URL -->
+                  <span class="link-block">
+                    <a href="https://github.com/MindVision-AI/GeoSVS" target="_blank"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fab fa-github"></i>
+                    </span>
+                    <span>Code</span>
+                  </a>
+                </span>
+
+                <!-- TODO: Update with your arXiv paper ID -->
+                <span class="link-block">
+                  <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank"
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- Paper abstract -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+
+    <div class="columns is-centered">
+      <div class="column is-full has-text-centered">
+        <figure class="image">
+          <img src="static/images/figure1.jpg" alt="GeoSVS Framework">
+        </figure>
+      </div>
+    </div>
+
+
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <!-- TODO: Replace with your paper abstract -->
+          <p>
+              Despite the remarkable success of video diffusion models in high-fidelity generation, synthesizing stereo video remains challenging due to the demand of cross-view consistency. Existing methods struggle with structural distortions from naive warping or require computationally prohibitive fine-tuning of video foundation models. In this paper, we present <strong>Geo</strong>metry-guided <strong>S</strong>tereo <strong>V</strong>ideo <strong>S</strong>ynthesis (<strong>GeoSVS</strong>), a novel, training-free framework that elegantly synergizes explicit geometric constraints with the robust implicit priors of pre-trained video diffusion models. To overcome the limitations of standard 3D warping, our framework introduces two core innovations. First, Cross-Frame Geometry-Guided Sampling (CFGS) accurately reconstructs disoccluded areas by aggregating reliable pixels across frames, providing a physically grounded geometric reference. Second, an Intra-Step Latent Refinement stage employs Dual-Path Latent Alignment (DLA) to seamlessly harmonize these structural anchors with the diffusion model's latent space.   By integrating precise geometric guidance, GeoSVS produces stereoscopically accurate videos with highly stable, temporally coherent textures. In addition, we present a new benchmark dataset that supports more reliable full-reference evaluation than existing no-reference benchmarks with diverse domains and controllable disparity settings. Extensive experiments on this benchmark demonstrate that our approach consistently outperforms existing baselines in both perceptual quality and cross-view consistency.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End paper abstract -->
+
+<!-- Method Overview -->
+<section class="hero is-small">
+  <div class="container is-max-desktop">
+
+    <!-- Title -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Method Overview</h2>
+      </div>
+    </div>
+
+    <!-- Figure -->
+    <div class="columns is-centered">
+      <div class="column is-full has-text-centered">
+        <figure class="image">
+          <img src="static/images/figure2.jpg" alt="GeoSVS Framework">
+        </figure>
+      </div>
+    </div>
+
+    <!-- Description -->
+    <div class="columns is-centered">
+      <div class="column is-four-fifths">
+        <div class="content has-text-justified">
+
+          <p>
+            Overview of the GeoSVS framework. Our pipeline transforms single-view video
+            into accurate stereoscopic pairs without multi-view fine-tuning.
+          </p>
+
+          <p>
+            (1) An initial depth-based splatting establishes the rigid stereoscopic layout
+            while identifying disoccluded regions.
+          </p>
+
+          <p>
+            (2) To resolve these structural “holes” without triggering generative hallucinations,
+            Cross-Frame Geometry-Guided Sampling (CFGS) retrieves and aggregates reliable,
+            motion-static pixels across frames, forming a physically grounded reference mask.
+          </p>
+
+          <p>
+            (3) During flow-matching synthesis, our Intra-Step Latent Refinement dynamically
+            harmonizes these geometric anchors with the diffusion model's pre-trained latent
+            manifold. A Dual-Path Latent Alignment (DLA) mechanism mathematically isolates
+            the precise structural corrections needed, guaranteeing exact physical geometry
+            without degrading the foundational generative prior.
+          </p>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- End Method Overview -->
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="section hero is-light">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+
+      <h2 class="title is-3 has-text-centered">Ours vs Baseline</h2>
+
+      <!-- 模型选择 -->
+    <div class="has-text-centered" style="margin-bottom: 2rem;">
+      <div style="
+        font-size:22px;
+        font-weight:700;
+        margin-bottom:8px;
+      ">
+        Select baseline model
+      </div>
+
+      <div style="
+        font-size:13px;
+        color:#666;
+        margin-bottom:12px;
+      ">
+        StereoCrafter and M2SVid are training-based; others are training-free.
+      </div>
+
+      <select id="modelSelector">
+        <option value="stereocrafter">StereoCrafter</option>
+        <option value="m2svid">M2SVid</option>
+        <option value="dissolvestereo">DissolveStereo</option>
+        <option value="stereodiffusion">StereoDiffusion</option>
+        <option value="svg">SVG</option>
+      </select>
+    </div>
+
+      <!-- 对比容器 -->
+      <div id="container" style="
+        position: relative;
+        max-width: 800px;
+        margin: auto;
+        overflow: hidden;
+        border: 1px solid #ccc;
+      ">
+
+        <!-- baseline（底层） -->
+        <video id="baselineVideo"
+               autoplay muted loop
+               style="
+                 width:100%;
+                 height:100%;
+                 display:block;
+                 object-fit:cover;
+               ">
+          <source id="baselineSource" src="static/videos/stereocrafter.mp4" type="video/mp4">
+        </video>
+
+        <!-- ours（裁剪层） -->
+        <div id="overlay" style="
+          position:absolute;
+          top:0;
+          left:0;
+          width:50%;
+          height:100%;
+          overflow:hidden;
+        ">
+
+          <video id="oursVideo"
+            autoplay muted loop
+            style="
+              position:absolute;
+              top:0;
+              left:0;
+
+              width:100vw;      /* ❗ 关键：固定宽度 */
+              max-width:800px;  /* 和 container 一致 */
+
+              height:100%;
+              object-fit:cover;
+            ">
+            <source id="oursSource" src="static/videos/ours.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <!-- 滑块 -->
+        <div id="slider" style="
+          position:absolute;
+          top:0;
+          left:50%;
+          width:4px;
+          height:100%;
+          background:white;
+          cursor:ew-resize;
+          z-index:10;
+        "></div>
+
+        </div>
+
+        <!-- 标签 -->
+        <div style="
+          display:flex;
+          justify-content:center;   /* 居中整体 */
+          gap:300px;                /* 两个标签之间的间距 */
+          max-width:800px;
+          margin:20px auto;
+          font-size:20px;           /* 字体变大 */
+          font-weight:600;          /* 稍微加粗更清晰 */
+        ">
+          <span>Ours</span>
+          <span>Baseline</span>
+        </div>
+
+    </div>
+  </div>
+</section>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+  const slider = document.getElementById('slider');
+  const overlay = document.getElementById('overlay');
+  const container = document.getElementById('container');
+
+  const baselineVideo = document.getElementById('baselineVideo');
+  const oursVideo = document.getElementById('oursVideo');
+
+  const baselineSource = document.getElementById('baselineSource');
+  const oursSource = document.getElementById('oursSource');
+
+  const modelSelector = document.getElementById('modelSelector');
+
+  // ================= 滑块控制 =================
+  function setPosition(x) {
+    const rect = container.getBoundingClientRect();
+    let pos = Math.min(Math.max(0, x - rect.left), rect.width);
+
+    overlay.style.width = pos + "px";
+    slider.style.left = pos + "px";
+  }
+
+  slider.onmousedown = () => {
+    document.onmousemove = (e) => setPosition(e.clientX);
+    document.onmouseup = () => {
+      document.onmousemove = null;
+      document.onmouseup = null;
+    };
+  };
+
+  slider.ontouchstart = () => {
+    document.ontouchmove = (e) => setPosition(e.touches[0].clientX);
+    document.ontouchend = () => {
+      document.ontouchmove = null;
+      document.ontouchend = null;
+    };
+  };
+
+  // ================= 切换 baseline =================
+  modelSelector.addEventListener('change', () => {
+    const model = modelSelector.value;
+
+    baselineSource.src = `static/videos/${model}.mp4`;
+
+    // 如果你有对应 ours（推荐）
+    // oursSource.src = `static/videos/${model}_ours.mp4`;
+
+    baselineVideo.load();
+    oursVideo.load();
+
+    baselineVideo.play();
+    oursVideo.play();
+  });
+
+  // ================= 视频同步 =================
+  baselineVideo.onplay = () => oursVideo.play();
+  baselineVideo.onpause = () => oursVideo.pause();
+
+  baselineVideo.ontimeupdate = () => {
+    if (Math.abs(baselineVideo.currentTime - oursVideo.currentTime) > 0.03) {
+      oursVideo.currentTime = baselineVideo.currentTime;
+    }
+  };
+
+});
+</script>
+
+
+
+
+
+
+
+
+<!-- Video carousel -->
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title is-3">GeoSVS Dataset: Representative Examples</h2>
+      <p class="subtitle is-6" style="margin-top: -10px;">
+        Left-view video, right-view video, warped video, occlusion mask, and flow fields (flows_stereo.pkl)
+      </p>
+      <div id="results-carousel" class="carousel results-carousel">
+        <div class="item item-video1">
+          <!-- TODO: Add poster image for better preview -->
+          <video poster="" id="video1" controls muted loop height="100%" preload="metadata">
+            <!-- Your video file here -->
+            <source src="static/videos/0b852fe2e5245db6d8e290ba5c70bbf2.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-video2">
+          <!-- TODO: Add poster image for better preview -->
+          <video poster="" id="video2" controls muted loop height="100%" preload="metadata">
+            <!-- Your video file here -->
+            <source src="static/videos/1d1729d5f05d9db2a70dee797cf2486b.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-video3">
+          <!-- TODO: Add poster image for better preview -->
+          <video poster="" id="video3" controls muted loop height="100%" preload="metadata">
+            <!-- Your video file here -->
+            <source src="static/videos/7d6fd42dff6f58b561237214a48dd7a5.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-video4">
+          <!-- TODO: Add poster image for better preview -->
+          <video poster="" id="video4" controls muted loop height="100%" preload="metadata">
+            <!-- Your video file here -->
+            <source src="static/videos/7e1a4f8e5838a2d3d9c7cb8e5fae41f8.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-video5">
+          <!-- TODO: Add poster image for better preview -->
+          <video poster="" id="video5" controls muted loop height="100%" preload="metadata">
+            <!-- Your video file here -->
+            <source src="static/videos/58bb89149ed14b0f390bda4237f27f0f.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-video6">
+          <!-- TODO: Add poster image for better preview -->
+          <video poster="" id="video6" controls muted loop height="100%" preload="metadata">
+            <!-- Your video file here -->
+            <source src="static/videos/2758ba5d27da8a7a1b8472f8100b3e5d.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-video8">
+          <!-- TODO: Add poster image for better preview -->
+          <video poster="" id="video8" controls muted loop height="100%" preload="metadata">
+            <!-- Your video file here -->
+            <source src="static/videos/939580f2904fbcf159dda5b52e102b70.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-video9">
+          <!-- TODO: Add poster image for better preview -->
+          <video poster="" id="video9" controls muted loop height="100%" preload="metadata">
+            <!-- Your video file here -->
+            <source src="static/videos/d956a16b70e3f095b212ffe7845f95df.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-video10">
+          <!-- TODO: Add poster image for better preview -->
+          <video poster="" id="video10" controls muted loop height="100%" preload="metadata">
+            <!-- Your video file here -->
+            <source src="static/videos/ec0de3ade5703b6e499b50f05104df78.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-video11">
+          <!-- TODO: Add poster image for better preview -->
+          <video poster="" id="video11" controls muted loop height="100%" preload="metadata">
+            <!-- Your video file here -->
+            <source src="static/videos/fb939c434310cd4dca8d24bd800106f9.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-video12">
+          <!-- TODO: Add poster image for better preview -->
+          <video poster="" id="video12" controls muted loop height="100%" preload="metadata">
+            <!-- Your video file here -->
+            <source src="static/videos/fb2697df13bab452e991774f7a81e9a5.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End video carousel -->
+
+
+<!--BibTex citation -->
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <div class="bibtex-header">
+        <h2 class="title">BibTeX</h2>
+        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+          <i class="fas fa-copy"></i>
+          <span class="copy-text">Copy</span>
+        </button>
+      </div>
+      <pre id="bibtex-code"><code>@article{YourPaperKey2024,
+  title={Your Paper Title Here},
+  author={First Author and Second Author and Third Author},
+  journal={Conference/Journal Name},
+  year={2024},
+  url={https://your-domain.com/your-project-page}
+}</code></pre>
+    </div>
+</section>
+<!--End BibTex citation -->
+
+
+  <footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+
+          <p>
+            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+<!-- Statcounter tracking code -->
+  
+<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+    <!-- End of Statcounter Code -->
+
+  </body>
+  </html>
