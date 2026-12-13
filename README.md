@@ -5,7 +5,7 @@
 <p align="center">
   <a href="">Yu Jiang</a><sup>1 2</sup>,
   <a href="">Xiaoyan Li</a><sup>2</sup>,
-  <a href="https://openreview.net/profile?id=~Chaofeng_Chen1">Chaofeng Chen</a><sup>1</sup>
+  <a href="https://openreview.net/profile?id=~Chaofeng_Chen1">Chaofeng Chen</a><sup>1 *</sup>
 </p>
 
 <p align="center">
