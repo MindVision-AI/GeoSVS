@@ -9,13 +9,16 @@
 </p>
 
 <p align="center">
-  <sup>1</sup>Wuhan University<br>
+  <sup>1</sup>School of Artificial Intelligence, Wuhan University<br>
   <sup>2</sup>Beijing University of Technology
+  <em><sup>*</sup>Corresponding author</em>
 </p>
 
 <a href=''><img src='https://img.shields.io/badge/arXiv-PDF-a92225'></a> &emsp;
 <a href='https://mindvision-ai.github.io/GeosVS_project_page'><img src='https://img.shields.io/badge/Project_Page-Page-64fefe' alt='Project Page'></a> &emsp;
 <a href='https://huggingface.co/datasets/mindvision-ai/GeoSVS'><img src='https://img.shields.io/badge/Dataset-HuggingFace-yellow' alt='Dataset'></a> &emsp;</div>
+
+
 
 <p align="center">
   <img src="assets/figure1.jpg" width="100%" alt="GeoSVS overview.">
