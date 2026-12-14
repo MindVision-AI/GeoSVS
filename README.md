@@ -10,8 +10,8 @@
 
 <p align="center">
   <sup>1</sup>School of Artificial Intelligence, Wuhan University<br>
-  <sup>2</sup>Beijing University of Technology
-  <em><sup>*</sup>Corresponding author</em>
+  <sup>2</sup>Beijing University of Technology<br>
+   <sub><em>*Corresponding author</em></sub>
 </p>
 
 <a href=''><img src='https://img.shields.io/badge/arXiv-PDF-a92225'></a> &emsp;
