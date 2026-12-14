@@ -5,12 +5,13 @@
 <p align="center">
   <a href="https://openreview.net/profile?id=~Yu_Jiang22">Yu Jiang</a><sup>1 2</sup>,
   <a href="https://openreview.net/profile?id=~Xiaoyan_Li4">Xiaoyan Li</a><sup>2</sup>,
-  <a href="https://openreview.net/profile?id=~Chaofeng_Chen1">Chaofeng Chen</a><sup>1 *</sup>
+  <a href="https://openreview.net/profile?id=~Chaofeng_Chen1">Chaofeng Chen</a><sup>1 3 *</sup>
 </p>
 
 <p align="center">
   <sup>1</sup>School of Artificial Intelligence, Wuhan University<br>
   <sup>2</sup>Beijing University of Technology<br>
+  <sup>3</sup>Institute for Math and AI, Wuhan<br>
    <sub><em>*Corresponding author</em></sub>
 </p>
 
