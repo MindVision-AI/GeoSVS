@@ -17,7 +17,7 @@
 
 <div align="center">
 <a href=''><img src='https://img.shields.io/badge/arXiv-PDF-a92225'></a> &emsp;
-<a href='https://mindvision-ai.github.io/GeosVS_project_page'><img src='https://img.shields.io/badge/Project_Page-Page-64fefe' alt='Project Page'></a> &emsp;
+<a href='https://mindvision-ai.github.io/GeoSVS/'><img src='https://img.shields.io/badge/Project_Page-Page-64fefe' alt='Project Page'></a> &emsp;
 <a href='https://huggingface.co/datasets/mindvision-ai/StereoBench-100'><img src='https://img.shields.io/badge/Dataset-HuggingFace-yellow' alt='Dataset'></a> 
 </div>
 
