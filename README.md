@@ -33,7 +33,7 @@
 </p>
 
 ## 📣 News
-- `2026/3/23` We released our inference code.
+- `2026/12/17` We released our inference code and benchmark.
 
 
 ## 🎞️ Showcases
@@ -186,7 +186,15 @@ We would like to thank the contributors to the [Wan](https://github.com/Wan-Vide
 ## 📚 Citation
 
 ```bibtex
-
+@misc{jiang2026seeingocclusionssteeringvideo,
+      title={Seeing Around Occlusions: Steering Video Diffusion with Geometric Anchors for Training-Free Stereo Video Synthesis}, 
+      author={Yu Jiang and Xiaoyan Li and Chaofeng Chen},
+      year={2026},
+      eprint={2612.28176},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.28176}, 
+}
 ```
 
 
